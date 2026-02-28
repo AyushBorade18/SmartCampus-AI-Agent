@@ -1,0 +1,29 @@
+VIT PUNE - FY B.TECH COMPUTER SCIENCE (ARTIFICIAL INTELLIGENCE) SYLLABUS
+
+SUBJECT: Problem Solving & Programming (C language)
+Credits: 4
+Unit 1: Introduction to C, Data Types, Operators, Expressions
+Unit 2: Control Structures (If-Else, Loops), Functions, Recursion
+Unit 3: Arrays, Pointers, Structures, and Basic File Handling
+Exam Weightage: 50 marks In-Sem, 50 marks End-Sem
+
+SUBJECT: Web Development
+Credits: 3
+Unit 1: HTML5 Structure, CSS3 Styling, Flexbox, Responsive Design
+Unit 2: JavaScript Fundamentals, DOM Manipulation, Event Listeners
+Unit 3: Introduction to Frontend Frameworks, API fetching
+Exam Weightage: 40 marks theory, 60 marks practical/project
+
+SUBJECT: Linear Algebra
+Credits: 3
+Unit 1: Matrices, Determinants, Systems of Linear Equations
+Unit 2: Vector Spaces, Linear Independence, Basis and Dimension
+Unit 3: Linear Transformations, Eigenvalues, Eigenvectors, Diagonalization
+Exam Weightage: 50 marks In-Sem, 50 marks End-Sem
+
+SUBJECT: Computer Organization and Architecture (COA)
+Credits: 4
+Unit 1: Digital Logic Circuits, Number Systems, Boolean Algebra
+Unit 2: Basic CPU Architecture, Instruction Sets, Addressing Modes
+Unit 3: Memory Hierarchy, Cache Memory, Pipelining Basics
+Exam Weightage: 50 marks In-Sem, 50 marks End-Sem
